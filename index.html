@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>قسم السوشيال</title>
+ <link rel="icon" href="logo.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap">
 <style>
 :root{--bg:#f5f6fa;--sf:#fff;--tx:#1b2233;--mu:#66708a;--ln:#e3e7f0;--ac:#2f5bea;--acs:#e8edff;--wr:#a35f00;--wrs:#fff1d6;--er:#b3261e;--ers:#fde7e5;--ok:#1f7a3d;--oks:#dff3e5;box-sizing:border-box}
@@ -79,6 +80,9 @@ details{margin:12px 0}summary{cursor:pointer;color:var(--ac)}
 .empty{padding:30px;text-align:center;color:var(--mu)}
 .login{max-width:340px;margin:12vh auto;background:var(--sf);border:1px solid var(--ln);border-radius:14px;padding:24px}
 .login h2{margin:0 0 14px}.login input{margin-bottom:10px}
+ .logo{display:block;max-width:100%;height:auto}
+.side .logo{height:36px;width:auto;margin:0 8px 14px}
+.login .logo{height:56px;width:auto;margin:0 auto 14px}
 </style>
 </head>
 <body>
@@ -158,10 +162,10 @@ function tabs(){const p=S.clients.filter(c=>!c.agent&&st(c,NOW)==="active").leng
  :[["analysis","الرئيسية"],["mine","عملائي"],["follow","المتابعة اليومية"],["tasks","التاسكات"]]}
 function render(){
  const A=document.getElementById("app");
- if(!me){A.innerHTML=`<div class="login"><h2>تسجيل الدخول</h2><input id="lu" placeholder="اسم المستخدم"><input id="lp" type="password" placeholder="كلمة المرور"><button class="p" data-act="login" style="width:100%">دخول</button>${err?`<p class="b r">${err}</p>`:""}<p class="note">للتجربة: mona (قائدة) أو sara أو ahmed أو nour، والباسورد 1234</p></div>`;document.getElementById("modal").innerHTML="";return}
+ if(!me){A.innerHTML=`A.innerHTML=`<div class="login"><img class="logo" src="logo.png" alt=""><h2>تسجيل الدخول</h2><input id="lu" placeholder="اسم المستخدم"><input id="lp" type="password" placeholder="كلمة المرور"><button class="p" data-act="login" style="width:100%">دخول</button>${err?`<p class="b r">${err}</p>`:""}<p class="note">للتجربة: mona (قائدة) أو sara أو ahmed أو nour، والباسورد 1234</p></div>`;document.getElementById("modal").innerHTML="";return}
  const t=tabs();if(!t.find(x=>x[0]===tab))tab=t[0][0];
  const v={analysis:vAn,inbox:vInbox,all:()=>vClients(S.clients,"كل العملاء"),mine:()=>vClients(S.clients.filter(c=>c.agent===me),"عملائي"),team:vTeam,follow:vFollow,tasks:vTasks}[tab];
- A.innerHTML=`<div class="shell"><aside class="side"><h1>قسم السوشيال</h1>${t.map(([k,l,n])=>`<button class="nv ${k===tab?"on":""}" data-tab="${k}">${l}${n?`<span class="cnt">${n}</span>`:""}</button>`).join("")}<div class="me">${esc(U(me).name)}<br><button class="s" data-act="logout">خروج</button></div></aside><main>${v()}</main></div>`;
+ A.innerHTML=`<div class="shell"><aside class="side"><h1><img class="logo" src="logo.png" alt="الشركة"></h1>${t.map(([k,l,n])=>`<button class="nv ${k===tab?"on":""}" data-tab="${k}">${l}${n?`<span class="cnt">${n}</span>`:""}</button>`).join("")}<div class="me">${esc(U(me).name)}<br><button class="s" data-act="logout">خروج</button></div></aside><main>${v()}</main></div>`;
  document.getElementById("modal").innerHTML=modal?vModal():"";
 }
 function vAn(){
