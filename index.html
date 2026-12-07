@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>قسم السوشيال</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap">
+<style>
+:root{--bg:#f5f6fa;--sf:#fff;--tx:#1b2233;--mu:#66708a;--ln:#e3e7f0;--ac:#2f5bea;--acs:#e8edff;--wr:#a35f00;--wrs:#fff1d6;--er:#b3261e;--ers:#fde7e5;--ok:#1f7a3d;--oks:#dff3e5;box-sizing:border-box}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1320;--sf:#171c2e;--tx:#e8ebf5;--mu:#9aa3bd;--ln:#262d45;--ac:#7c9bff;--acs:#222c55;--wr:#f0b04d;--wrs:#3a2c12;--er:#ff8a80;--ers:#3d1a18;--ok:#7fd69a;--oks:#173a25}}
+:root[data-theme="dark"]{--bg:#0f1320;--sf:#171c2e;--tx:#e8ebf5;--mu:#9aa3bd;--ln:#262d45;--ac:#7c9bff;--acs:#222c55;--wr:#f0b04d;--wrs:#3a2c12;--er:#ff8a80;--ers:#3d1a18;--ok:#7fd69a;--oks:#173a25}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.65 "IBM Plex Sans Arabic",Tahoma,sans-serif;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+select,input,textarea,button{font:inherit;color:var(--tx)}
+select,input,textarea{background:var(--sf);border:1px solid var(--ln);border-radius:8px;padding:8px 11px;width:100%}
+button{background:var(--sf);border:1px solid var(--ln);border-radius:8px;padding:7px 14px;cursor:pointer}
+button:hover{border-color:var(--ac)}
+button.p{background:var(--ac);color:#fff;border-color:var(--ac);font-weight:600}
+button.s{padding:3px 11px;font-size:13px}
+button.d{border-style:dashed;color:var(--mu)}
+:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
+.shell{display:grid;grid-template-columns:210px 1fr;min-height:100vh}
+.side{background:var(--sf);border-inline-end:1px solid var(--ln);padding:18px 12px;display:flex;flex-direction:column;gap:4px;position:sticky;top:0;height:100vh}
+.side h1{font-size:17px;margin:0 8px 16px}
+.side .nv{border:0;background:none;text-align:right;padding:9px 12px;border-radius:8px;color:var(--mu);display:flex;justify-content:space-between}
+.side .nv.on{background:var(--acs);color:var(--ac);font-weight:600}
+.side .me{margin-top:auto;padding:10px 8px;border-top:1px solid var(--ln);font-size:13px}
+.cnt{background:var(--ac);color:#fff;border-radius:99px;font-size:12px;padding:0 8px}
+main{padding:24px;max-width:1200px;width:100%}
+@media(max-width:800px){.shell{display:block}.side{position:static;height:auto;flex-direction:row;overflow-x:auto;padding:10px;align-items:center}.side h1{display:none}.side .nv{white-space:nowrap}.side .me{margin:0;border:0;white-space:nowrap}main{padding:14px}}
+.ph{display:flex;gap:12px;align-items:center;margin-bottom:18px;flex-wrap:wrap}
+.ph h2{margin:0;font-size:22px;flex:1}
+.ph select,.ph input{width:auto}
+.note{color:var(--mu);font-size:13px}
+.b{display:inline-block;padding:0 10px;border-radius:99px;font-size:12.5px;white-space:nowrap}
+.b.g{background:var(--oks);color:var(--ok)}.b.y{background:var(--wrs);color:var(--wr)}.b.r{background:var(--ers);color:var(--er)}.b.n{background:var(--acs);color:var(--ac)}.b.m{background:var(--bg);color:var(--mu);border:1px solid var(--ln)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px}
+.card{background:var(--sf);border:1px solid var(--ln);border-radius:12px;padding:16px}
+.card.k{cursor:pointer}.card.k:hover{border-color:var(--ac)}
+.card h3{margin:0 0 8px;font-size:15px}
+.row{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.sp{flex:1}
+.cn{font-size:16px;font-weight:600}
+.hero{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+.hero .big{font-size:52px;font-weight:700;line-height:1}
+.pg{height:12px;border-radius:99px;background:var(--ln);overflow:hidden;min-width:200px;flex:1}
+.pg i{display:block;height:100%;background:var(--ac)}
+.kp{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:10px;margin:14px 0}
+.kp div{background:var(--sf);border:1px solid var(--ln);border-radius:10px;padding:10px 14px;font-size:13px;color:var(--mu)}
+.kp b{display:block;font-size:22px;color:var(--tx)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px;margin-bottom:14px}
+.br{display:grid;grid-template-columns:140px 1fr 24px;gap:8px;align-items:center;font-size:13px;margin-bottom:4px}
+.br i{display:block;height:10px;background:var(--ac);border-radius:3px}
+.pie{width:120px;height:120px;border-radius:50%}
+.wrap{overflow-x:auto;background:var(--sf);border:1px solid var(--ln);border-radius:12px}
+table{border-collapse:collapse;width:100%;min-width:640px}
+th{text-align:right;font-weight:600;font-size:13px;color:var(--mu);padding:10px 14px;border-bottom:1px solid var(--ln);white-space:nowrap}
+td{padding:11px 14px;border-bottom:1px solid var(--ln);vertical-align:top}
+tr:last-child td{border-bottom:0}
+.stp{display:flex;gap:4px;align-items:center;font-size:12px;color:var(--mu)}
+.stp span{padding:0 8px;border-radius:99px;border:1px solid var(--ln)}
+.stp span.on{background:var(--ac);color:#fff;border-color:var(--ac)}
+.stp span.dn{background:var(--acs);color:var(--ac);border-color:var(--acs)}
+.ban{background:var(--acs);color:var(--tx);border-radius:10px;padding:10px 14px;margin-bottom:14px;font-size:13.5px}
+.chip{border:1px solid var(--ln);border-radius:6px;padding:0 8px;font-size:12.5px;cursor:pointer;color:var(--mu);background:var(--sf)}
+.chip.on{background:var(--acs);color:var(--ac);border-color:var(--ac)}
+.ov{position:fixed;inset:0;background:rgba(10,14,30,.5);display:flex;align-items:center;justify-content:center;padding:16px;z-index:20}
+.ov.sh{padding:0;align-items:stretch;justify-content:flex-start}
+.md{background:var(--sf);border-radius:14px;padding:20px;width:100%;max-width:540px;max-height:90vh;overflow:auto}
+.sheet{border-radius:0;max-width:460px;max-height:none;height:100%}
+.md h3{margin:0 0 14px;font-size:18px}
+.fg{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fg label{display:block;font-size:13px;color:var(--mu)}
+.fg .w{grid-column:1/-1}
+details{margin:12px 0}summary{cursor:pointer;color:var(--ac)}
+.tl{border-inline-start:2px solid var(--ln);padding-inline-start:12px;margin:8px 4px}
+.tl div{margin-bottom:10px}
+.empty{padding:30px;text-align:center;color:var(--mu)}
+.login{max-width:340px;margin:12vh auto;background:var(--sf);border:1px solid var(--ln);border-radius:14px;padding:24px}
+.login h2{margin:0 0 14px}.login input{margin-bottom:10px}
+</style>
+</head>
+<body>
+<div id="app"></div><div id="modal"></div>
+<script>
+const TODAY=new Date();TODAY.setHours(0,0,0,0);
+const iso=d=>d.toISOString().slice(0,10);
+const ago=n=>{const d=new Date(TODAY);d.setDate(d.getDate()-n);return iso(d)};
+const recent=n=>ago(Math.min(n,TODAY.getDate()-1));
+const KEY="social-mvp-v3";
+const PL=[["ig","إنستجرام"],["sc","سناب"],["tk","تيك توك"],["x","X"]];
+const DEPTS=["Graphic","Motion","Content","Media Buying"];
+const PH=["Brief","Access","Market and niche study","Plan","Client Orders","Creative Tasks","Publish","Meeting","Campaign Launch","Monthly Report","Contract Renewal","Stopped","Back","Hold"];
+const DONE=["Monthly Report","Contract Renewal"],STEPS=["جديد","بدأ","تم","معتمد"];
+const nextM=m=>{let[y,n]=m.split("-").map(Number);n++;if(n>12){n=1;y++}return y+"-"+String(n).padStart(2,"0")};
+function seed(){
+ const pf=a=>Object.fromEntries(PL.map(([k],i)=>[k,{check:!!a[i]}]));
+ const mk=(id,name,group,cat,pkg,start,agent,ev,a,note)=>({id,code:"SM-"+(100+ +id.slice(1)),name,group,cat,pkg,start,agent,ev:ev||[],note:note||"",pf:pf(a)});
+ return{
+  users:[{id:"tl",user:"mona",pass:"1234",name:"منى (قائدة الفريق)",role:"tl",join:ago(900)},{id:"a1",user:"sara",pass:"1234",name:"سارة",role:"agent",join:ago(400)},{id:"a2",user:"ahmed",pass:"1234",name:"أحمد",role:"agent",join:ago(200)},{id:"a3",user:"nour",pass:"1234",name:"نور (موظفة جديدة)",role:"agent",join:recent(5)}],
+  clients:[
+   mk("c1","مطعم الشرق","G1","Services","Full",ago(160),"a1",0,[1,1,1,0]),
+   mk("c2","عيادة ليان","G1","Services","Social",ago(75),"a1",0,[1,0,1,0]),
+   mk("c3","براند نيو ستايل","G2","Exclusive","Full",recent(4),"a1",0,[0,0,0,0],"عميل جديد"),
+   mk("c4","مركز الأمل","G2","Dropshipping","Social",ago(240),"a2",0,[1,1,0,0]),
+   mk("c5","كافيه رواق","G1","Services","Full",ago(300),"a2",[{t:"stop",d:ago(70)}],[1,0,0,0]),
+   mk("c6","عقارات الندى","G3","Exclusive","Full",recent(2),null,0,[0,0,0,0]),
+   mk("c7","صيدلية الحياة","G3","Services","Social",ago(120),null,[{t:"hold",d:ago(40)}],[1,1,0,0],"في الهولد لحد الباك"),
+   mk("c8","متجر لمسة","G2","Dropshipping","Full",ago(100),"a2",0,[1,1,1,1])],
+  follow:[
+   {id:"f1",date:ago(1),client:"c1",agent:"a1",phase:"Publish",details:"نشر ريل جديد + ستوري",pub:ago(1),followers:12400,impression:58000,reach:41000,viewer:9000,visits:1300,engagement:4.2,audience:"مصر 78%"},
+   {id:"f2",date:ago(0),client:"c4",agent:"a2",phase:"Monthly Report",details:"تقرير الشهر اتسلم",pub:"",followers:8000,impression:20000,reach:15000,viewer:3000,visits:400,engagement:3.1,audience:"مصر 90%"}],
+  tasks:[
+   {id:"t1",ts:ago(2),dept:"Graphic",agent:"a1",type:"تصميم بوست",client:"c1",priority:"عالية",deadline:ago(-1),note:"ثلاث تصميمات للعرض",status:"بدأ",reason:""},
+   {id:"t2",ts:ago(1),dept:"Motion",agent:"a1",type:"ريل موشن",client:"c2",priority:"عادية",deadline:ago(-4),note:"",status:"جديد",reason:""},
+   {id:"t3",ts:ago(4),dept:"Graphic",agent:"a1",type:"غلاف ستوري",client:"c1",priority:"عادية",deadline:ago(0),note:"",status:"تم",reason:""}]};
+}
+let S;try{S=JSON.parse(localStorage.getItem(KEY))}catch(e){}
+if(!S)S=seed();
+let me=null,tab="",modal=null,mon=iso(TODAY).slice(0,7),fag="all",err="",q="",sf="all";
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const U=id=>S.users.find(u=>u.id===id),C=id=>S.clients.find(c=>c.id===id);
+const esc=s=>String(s??"").replace(/[&<>"]/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[m]));
+const isTL=()=>me&&U(me).role==="tl";
+const V=id=>document.getElementById(id)?.value;
+const NOW=iso(TODAY).slice(0,7);
+function st(c,m=mon){
+ const l=c.ev[c.ev.length-1];if(!l||l.t==="back")return"active";
+ const sm=l.d.slice(0,7);if(m<sm)return"active";
+ if(l.t==="hold")return"hold";
+ const first=c.start.slice(0,7)===sm;
+ if(m===sm)return first?"stopped":"lost";
+ if(first&&m===nextM(sm))return"lost";
+ return"stopped";
+}
+const lastEv=c=>c.ev[c.ev.length-1]?.t;
+const agentNew=(u,m=mon)=>u.join.slice(0,7)>=m;
+const counted=(c,m=mon)=>st(c,m)==="active"&&c.start.slice(0,7)<m&&!(c.agent&&agentNew(U(c.agent),m));
+const phase=c=>{const f=S.follow.filter(x=>x.client===c.id).sort((a,b)=>b.date.localeCompare(a.date))[0];return f?f.phase:"—"};
+const doneIn=(c,m=mon)=>S.follow.find(f=>f.client===c.id&&f.date.slice(0,7)===m&&DONE.includes(f.phase));
+const SL={active:["g","Active"],hold:["y","Hold"],stopped:["m","Stopped"],lost:["r","Lost"]};
+const stB=c=>{const[k,l]=SL[st(c,NOW)];return`<span class="b ${k}">${l}</span>`};
+function tgtB(c){
+ const s=st(c,NOW);
+ if(s==="hold")return'<span class="b y">Hold لحد الباك</span>';
+ if(s==="stopped")return'<span class="b m">خارج التارجت</span>';
+ if(s==="lost")return'<span class="b r">Lost الشهر ده</span>';
+ if(c.start.slice(0,7)>=NOW)return'<span class="b y">شهر أول – بدون تارجت</span>';
+ if(c.agent&&agentNew(U(c.agent),NOW))return'<span class="b y">موظف جديد – بدون تارجت</span>';
+ return'<span class="b g">في التارجت</span>';
+}
+const visible=()=>S.clients.filter(c=>isTL()||c.agent===me);
+const myTasks=()=>S.tasks.filter(t=>isTL()||t.agent===me);
+
+function tabs(){const p=S.clients.filter(c=>!c.agent&&st(c,NOW)==="active").length;
+ return isTL()?[["analysis","التحليلات"],["inbox","وارد من السيلز",p],["all","كل العملاء"],["team","الفريق"],["follow","المتابعة اليومية"],["tasks","التاسكات"]]
+ :[["analysis","الرئيسية"],["mine","عملائي"],["follow","المتابعة اليومية"],["tasks","التاسكات"]]}
+function render(){
+ const A=document.getElementById("app");
+ if(!me){A.innerHTML=`<div class="login"><h2>تسجيل الدخول</h2><input id="lu" placeholder="اسم المستخدم"><input id="lp" type="password" placeholder="كلمة المرور"><button class="p" data-act="login" style="width:100%">دخول</button>${err?`<p class="b r">${err}</p>`:""}<p class="note">للتجربة: mona (قائدة) أو sara أو ahmed أو nour، والباسورد 1234</p></div>`;document.getElementById("modal").innerHTML="";return}
+ const t=tabs();if(!t.find(x=>x[0]===tab))tab=t[0][0];
+ const v={analysis:vAn,inbox:vInbox,all:()=>vClients(S.clients,"كل العملاء"),mine:()=>vClients(S.clients.filter(c=>c.agent===me),"عملائي"),team:vTeam,follow:vFollow,tasks:vTasks}[tab];
+ A.innerHTML=`<div class="shell"><aside class="side"><h1>قسم السوشيال</h1>${t.map(([k,l,n])=>`<button class="nv ${k===tab?"on":""}" data-tab="${k}">${l}${n?`<span class="cnt">${n}</span>`:""}</button>`).join("")}<div class="me">${esc(U(me).name)}<br><button class="s" data-act="logout">خروج</button></div></aside><main>${v()}</main></div>`;
+ document.getElementById("modal").innerHTML=modal?vModal():"";
+}
+function vAn(){
+ let l=visible();if(isTL()&&fag!=="all")l=l.filter(c=>c.agent===fag);
+ const s=c=>st(c,mon),act=l.filter(c=>s(c)==="active"),tg=l.filter(c=>counted(c)),dn=tg.filter(c=>doneIn(c));
+ const T=tg.length,D=dn.length,pct=T?Math.round(D/T*1000)/10:0;
+ const ph={};PH.forEach(p=>ph[p]=0);act.forEach(c=>{const p=phase(c);if(p in ph)ph[p]++});
+ const mx=Math.max(1,...Object.values(ph)),cat={};l.forEach(c=>cat[c.cat]=(cat[c.cat]||0)+1);
+ const col=["#2f5bea","#e06666","#f1c232","#4aa66a","#8e7cc3"];let a=0;const tot=l.length||1;
+ const gr=Object.values(cat).map((n,i)=>{const z=a;a+=n/tot*100;return`${col[i%5]} ${z}% ${a}%`}).join(",");
+ return`<div class="ph"><h2>${isTL()?"التحليلات":"أهلًا "+esc(U(me).name)}</h2><input type="month" id="mon" value="${mon}">${isTL()?`<select id="fag"><option value="all">كل الموظفين</option>${S.users.map(u=>`<option value="${u.id}" ${fag===u.id?"selected":""}>${esc(u.name)}</option>`).join("")}</select>`:""}</div>
+ <div class="card"><div class="hero"><div><div class="note">التارجت</div><div class="big" style="color:${T&&pct>=100?"var(--ok)":"var(--tx)"}">${pct}%</div></div>
+ <div style="flex:1;min-width:220px"><div class="row"><b>${D} من ${T} عميل</b><span class="sp"></span><span class="b ${!T?"m":pct>=100?"g":"r"}">${!T?"مفيش تارجت للفترة دي":pct>=100?"Target Achieved":"Below Target"}</span></div><div class="pg" style="margin:8px 0"><i style="width:${Math.min(100,pct)}%"></i></div><div class="note">العميل بيتحقق لما يتسجل له Monthly Report أو Contract Renewal في الشهر. المتبقي ${T-D}.</div></div></div></div>
+ <div class="kp"><div><b>${l.length}</b>إجمالي العملاء</div><div><b>${act.length}</b>Active</div><div><b>${l.filter(c=>s(c)==="hold").length}</b>Hold</div>${isTL()?`<div><b>${S.clients.filter(c=>!c.agent&&st(c)==="active").length}</b>Pending</div>`:""}<div><b>${l.filter(c=>s(c)==="lost").length}</b>Lost</div><div><b>${l.filter(c=>s(c)==="stopped").length}</b>Stopped</div></div>
+ <div class="grid"><div class="card"><h3>العملاء حسب آخر مرحلة</h3>${PH.map(p=>`<div class="br"><span>${p}</span><i style="width:${ph[p]/mx*100}%;${ph[p]?"":"opacity:.15"}"></i><b>${ph[p]}</b></div>`).join("")}</div>
+ <div class="card"><h3>تصنيف العملاء</h3><div class="row" style="gap:18px"><div class="pie" style="background:conic-gradient(${gr||"var(--ln) 0 100%"})"></div><div>${Object.entries(cat).map(([k,n],i)=>`<div><span style="color:${col[i%5]}">●</span> ${esc(k)}: ${n}</div>`).join("")}</div></div></div></div>
+ <h3>عملاء التارجت</h3><div class="wrap">${T?`<table><tr><th>العميل</th><th>تحقق؟</th><th>الموظف</th><th>نوع التحقيق</th><th>آخر مرحلة</th></tr>${tg.map(c=>{const d=doneIn(c);return`<tr><td>${esc(c.name)}<div class="note">${c.code}</div></td><td>${d?'<b style="color:var(--ok)">✓ تم</b>':'<b style="color:var(--er)">✗ لسه</b>'}</td><td>${esc(U(c.agent)?.name||"–")}</td><td>${d?d.phase:"–"}</td><td>${phase(c)}</td></tr>`}).join("")}</table>`:'<div class="empty">مفيش عملاء في التارجت الشهر ده.</div>'}</div>`;
+}
+function vInbox(){
+ const l=S.clients.filter(c=>!c.agent&&st(c,NOW)==="active"),ag=S.users.map(u=>`<option value="${u.id}">${esc(u.name)}</option>`).join("");
+ return`<div class="ph"><h2>وارد من السيلز</h2><button data-act="simnew">+ محاكاة عميل جديد</button></div><p class="note">عملاء Full أو فيها سوشيال. اختاري الموظف ووزّعي.</p>
+ <div class="cards">${l.map(c=>`<div class="card"><div class="cn">${esc(c.name)}</div><div class="note">${c.code}</div><div class="row" style="margin:8px 0"><span class="b n">${c.pkg}</span>${c.start.slice(0,7)>=NOW?'<span class="b y">جديد – بدون تارجت</span>':'<span class="b m">عميل قديم</span>'}</div><div class="note">${esc(c.note)}</div><div class="row" style="margin-top:10px"><select id="as-${c.id}" style="flex:1">${ag}</select><button class="p" data-act="assign" data-id="${c.id}">وزّع</button></div></div>`).join("")||'<div class="empty">مفيش عملاء منتظرين توزيع.</div>'}</div>`;
+}
+function vTeam(){
+ return`<div class="ph"><h2>الفريق</h2></div><div class="wrap"><table><tr><th>الموظف</th><th>تاريخ التعيين</th><th>عملاء معاه</th><th>التارجت</th><th>تحقق</th><th>النسبة</th></tr>${S.users.map(u=>{const m=S.clients.filter(c=>c.agent===u.id&&["active","hold"].includes(st(c,NOW))),nw=agentNew(u,NOW),tg=nw?[]:m.filter(c=>counted(c,NOW)),d=tg.filter(c=>doneIn(c,NOW)).length;return`<tr><td>${esc(u.name)}</td><td>${u.join}</td><td>${m.length}</td><td>${nw?'<span class="b y">شهر أول – بدون تارجت</span>':tg.length}</td><td>${nw?"–":d}</td><td>${tg.length?Math.round(d/tg.length*100)+"%":"–"}</td></tr>`}).join("")}</table></div>`;
+}
+function cards(){
+ const l=(isTL()&&tab==="all"?S.clients:S.clients.filter(c=>c.agent===me)).filter(c=>(sf==="all"||st(c,NOW)===sf)&&(!q||(c.name+c.code).toLowerCase().includes(q.toLowerCase())));
+ return l.map(c=>`<div class="card k" data-act="open" data-id="${c.id}"><div class="row"><div class="cn">${esc(c.name)}</div><span class="sp"></span>${stB(c)}</div><div class="note">${c.code} – ${c.pkg} – ${esc(c.cat)}</div>
+ <div class="row" style="margin:10px 0"><span class="b n">${phase(c)}</span>${tgtB(c)}</div>
+ <div class="row"><span class="note">${isTL()?(c.agent?esc(U(c.agent).name):"غير موزع"):"بدأ "+c.start}</span><span class="sp"></span><button class="s p" data-act="mfollow" data-id="${c.id}">+ متابعة</button></div></div>`).join("")||'<div class="empty">مفيش عملاء بالشكل ده.</div>';
+}
+function vClients(_,title){
+ return`<div class="ph"><h2>${title}</h2><input id="q" placeholder="ابحثي بالاسم أو الكود" value="${esc(q)}"><select id="sf">${[["all","كل الحالات"],["active","Active"],["hold","Hold"],["stopped","Stopped"],["lost","Lost"]].map(([k,n])=>`<option value="${k}" ${sf===k?"selected":""}>${n}</option>`).join("")}</select></div><div class="cards" id="cl">${cards()}</div>`;
+}
+function vFollow(){
+ const l=S.follow.filter(f=>isTL()||f.agent===me).sort((a,b)=>b.date.localeCompare(a.date));
+ const m=n=>n>=1e3?(n/1e3).toFixed(n>=1e4?0:1)+"K":n;
+ return`<div class="ph"><h2>المتابعة اليومية</h2><button class="p" data-act="mfollow">+ تسجيل متابعة</button></div><div class="wrap">${l.length?`<table><tr><th>التاريخ</th><th>العميل</th><th>المرحلة</th><th>التفاصيل</th><th>الأداء</th></tr>${l.map(f=>`<tr><td>${f.date}</td><td>${esc(C(f.client)?.name)}<div class="note">${esc(U(f.agent)?.name)}</div></td><td><span class="b ${DONE.includes(f.phase)?"g":"n"}">${f.phase}</span></td><td>${esc(f.details)}</td><td class="note">Followers ${m(f.followers)}<br>Reach ${m(f.reach)}<br>Impression ${m(f.impression)}<br>Engagement ${f.engagement}%</td></tr>`).join("")}</table>`:'<div class="empty">لسه مفيش متابعات.</div>'}</div>`;
+}
+function stepper(t){
+ if(t.status==="مرفوض")return`<div class="stp"><span class="dn">جديد</span><span class="dn">بدأ</span><span class="dn">تم</span><span class="b r">مرفوض</span></div>`;
+ if(t.status==="ملغي")return'<span class="b m">ملغي</span>';
+ const i=STEPS.indexOf(t.status);
+ return`<div class="stp">${STEPS.map((s,k)=>`<span class="${k===i?"on":k<i?"dn":""}">${s}</span>`).join("")}</div>`;
+}
+function vTasks(){
+ const l=myTasks().sort((a,b)=>b.ts.localeCompare(a.ts));
+ const bt=(t,a,n,c="")=>`<button class="s ${c}" data-act="${a}" data-id="${t.id}">${n}</button>`;
+ return`<div class="ph"><h2>التاسكات</h2><button class="p" data-act="mtask">+ تاسك جديد</button></div>
+ <div class="ban">حالات "بدأ" و"تم" بتيجي تلقائي من شيت القسم (API). هنا تقدري تعتمدي التاسك أو ترفضيه بعد "تم"، أو تلغيه قبل ما يخلص.</div>
+ <div class="wrap">${l.length?`<table><tr><th>التاسك</th><th>القسم</th><th>الديدلاين</th><th>الحالة</th><th>إجراء</th></tr>${l.map(t=>{const late=["جديد","بدأ"].includes(t.status)&&t.deadline<iso(TODAY);return`<tr><td><b>${esc(t.type)}</b> ${t.priority==="عالية"?'<span class="b r">عالية</span>':""}<div class="note">${esc(C(t.client)?.name)}${isTL()?" – "+esc(U(t.agent)?.name):""}</div>${t.note?`<div class="note">${esc(t.note)}</div>`:""}${t.reason?`<div class="note">السبب: ${esc(t.reason)}</div>`:""}</td><td>${t.dept}</td><td>${t.deadline}${late?' <span class="b r">متأخر</span>':""}</td><td>${stepper(t)}</td>
+ <td><div class="row">${t.status==="تم"?bt(t,"approve","اعتماد","p")+bt(t,"rej","رفض"):""}${["جديد","بدأ","مرفوض"].includes(t.status)?bt(t,"can","إلغاء"):""}${["جديد","بدأ","تم","مرفوض"].includes(t.status)?bt(t,"sim","محاكاة القسم","d"):""}</div></td></tr>`}).join("")}</table>`:'<div class="empty">مفيش تاسكات.</div>'}</div>`;
+}
+function vModal(){
+ const m=modal,cur=visible().filter(c=>st(c,NOW)!=="stopped"),opts=cur.map(c=>`<option value="${c.id}" ${m.cid===c.id?"selected":""}>${c.code} – ${esc(c.name)}</option>`).join("");
+ if(m.t==="client"){const c=C(m.cid),fl=S.follow.filter(f=>f.client===c.id).sort((a,b)=>b.date.localeCompare(a.date)),tk=S.tasks.filter(t=>t.client===c.id);
+  return`<div class="ov sh"><div class="md sheet"><div class="row"><h3 style="margin:0">${esc(c.name)}</h3><span class="sp"></span><button class="s" data-act="close">إغلاق</button></div><div class="note">${c.code} – ${c.pkg} – ${c.group} – ${esc(c.cat)} – بدأ ${c.start}</div>
+  <div class="row" style="margin:12px 0">${stB(c)}${tgtB(c)}<span class="b n">${phase(c)}</span></div><div class="row" style="margin-bottom:12px">${PL.map(([k,n])=>`<span class="chip ${c.pf[k].check?"on":""}" data-act="chk" data-id="${c.id}" data-k="${k}">${n}</span>`).join("")}</div>
+  <div class="row"><button class="p" data-act="mfollow" data-id="${c.id}">+ متابعة</button>${!lastEv(c)||lastEv(c)==="back"?`<button data-act="ev" data-id="${c.id}" data-v="hold">Hold</button><button data-act="ev" data-id="${c.id}" data-v="stop">Stop</button>`:`<button data-act="ev" data-id="${c.id}" data-v="back">Back</button>`}${isTL()?`<button data-act="reas" data-id="${c.id}">نقل لموظف</button>`:""}</div>
+  <h4>سجل المتابعة</h4><div class="tl">${fl.map(f=>`<div><b>${f.phase}</b> <span class="note">${f.date}</span><div class="note">${esc(f.details)}</div></div>`).join("")||'<span class="note">لسه مفيش متابعات.</span>'}</div>
+  <h4>التاسكات</h4>${tk.map(t=>`<div class="row" style="margin-bottom:6px"><span>${esc(t.type)}</span><span class="note">${t.dept}</span><span class="sp"></span>${stepper(t)}</div>`).join("")||'<span class="note">مفيش تاسكات.</span>'}</div></div>`}
+ if(m.t==="follow")return`<div class="ov"><div class="md"><h3>تسجيل متابعة</h3><div class="fg"><label class="w">العميل<select id="m-client">${opts}</select></label><label>المرحلة<select id="m-phase">${PH.map(p=>`<option>${p}</option>`).join("")}</select></label><label>التاريخ<input id="m-date" type="date" value="${iso(TODAY)}"></label><label class="w">التفاصيل<textarea id="m-details" rows="2"></textarea></label></div>
+ <details><summary>أرقام الأداء (اختياري)</summary><div class="fg" style="margin-top:10px"><label>تاريخ النشر<input id="m-pub" type="date"></label><label>Followers<input id="m-fo" type="number"></label><label>Impression<input id="m-im" type="number"></label><label>Reach<input id="m-re" type="number"></label><label>Viewer<input id="m-vi" type="number"></label><label>Visits<input id="m-vs" type="number"></label><label>Engagement %<input id="m-en" type="number" step="0.1"></label><label>Audience<input id="m-au"></label></div></details>
+ <p class="note">اختيار Stopped أو Hold أو Back بيغيّر حالة العميل تلقائيًا.</p><div class="row"><button class="p" data-act="sfollow">حفظ</button><button data-act="close">إلغاء</button></div></div></div>`;
+ if(m.t==="task")return`<div class="ov"><div class="md"><h3>تاسك جديد</h3><div class="fg"><label>القسم<select id="m-dept">${DEPTS.map(d=>`<option>${d}</option>`).join("")}</select></label><label>نوع التاسك<input id="m-type" placeholder="مثال: تصميم بوست"></label><label class="w">العميل<select id="m-client">${opts}</select></label><label>الأولوية<select id="m-pr"><option>عادية</option><option>عالية</option></select></label><label>الديدلاين<input id="m-dl" type="date" value="${ago(-3)}"></label><label class="w">ملاحظات أو رابط Drive<textarea id="m-note" rows="2"></textarea></label></div><div class="row" style="margin-top:14px"><button class="p" data-act="stask">إرسال للقسم</button><button data-act="close">إلغاء</button></div></div></div>`;
+ if(m.t==="reason")return`<div class="ov"><div class="md"><h3>${m.v==="مرفوض"?"سبب الرفض":"سبب الإلغاء"}</h3><textarea id="m-reason" rows="3" placeholder="اكتبي السبب"></textarea><div class="row" style="margin-top:14px"><button class="p" data-act="sreason" data-id="${m.id}" data-v="${m.v}">تأكيد</button><button data-act="close">رجوع</button></div></div></div>`;
+ return`<div class="ov"><div class="md"><h3>نقل العميل</h3><select id="m-ag">${S.users.map(u=>`<option value="${u.id}">${esc(u.name)}</option>`).join("")}</select><div class="row" style="margin-top:14px"><button class="p" data-act="sreas" data-id="${m.cid}">نقل</button><button data-act="close">إلغاء</button></div></div></div>`;
+}
+const setEv=(c,t)=>c.ev.push({t,d:iso(TODAY)});
+document.addEventListener("click",e=>{
+ if(e.target.classList.contains("ov")){modal=null;return render()}
+ const nb=e.target.closest("[data-tab]");if(nb){tab=nb.dataset.tab;modal=null;return render()}
+ const b=e.target.closest("[data-act]");if(!b)return;
+ const a=b.dataset.act,id=b.dataset.id,c=id&&C(id),t=id&&S.tasks.find(x=>x.id===id);
+ if(a==="login"){const u=S.users.find(x=>x.user===V("lu").trim()&&x.pass===V("lp"));if(u){me=u.id;err="";tab=""}else err="اسم المستخدم أو كلمة المرور غلط"}
+ else if(a==="logout"){me=null;tab="";fag="all";modal=null}
+ else if(a==="close")modal=null;
+ else if(a==="open")modal={t:"client",cid:id};
+ else if(a==="simnew"){const n=S.clients.length+101;S.clients.push({id:"c"+Date.now(),code:"SM-"+n,name:"عميل جديد "+n,group:"G1",cat:"Services",pkg:Math.random()>.5?"Full":"Social",start:iso(TODAY),agent:null,ev:[],note:"من السيلز",pf:Object.fromEntries(PL.map(([k])=>[k,{check:false}]))})}
+ else if(a==="assign")c.agent=V("as-"+id);
+ else if(a==="chk")c.pf[b.dataset.k].check=!c.pf[b.dataset.k].check;
+ else if(a==="ev")setEv(c,b.dataset.v);
+ else if(a==="reas")modal={t:"reas",cid:id};
+ else if(a==="sreas"){c.agent=V("m-ag");modal={t:"client",cid:id}}
+ else if(a==="mfollow")modal={t:"follow",cid:id};
+ else if(a==="mtask")modal={t:"task"};
+ else if(a==="sfollow"){const n=x=>Number(V(x))||0,cc=C(V("m-client")),p=V("m-phase");if(!cc)return;
+  S.follow.push({id:"f"+Date.now(),date:V("m-date"),client:cc.id,agent:cc.agent||me,phase:p,details:V("m-details"),pub:V("m-pub"),followers:n("m-fo"),impression:n("m-im"),reach:n("m-re"),viewer:n("m-vi"),visits:n("m-vs"),engagement:n("m-en"),audience:V("m-au")});
+  if(p==="Stopped")setEv(cc,"stop");else if(p==="Hold")setEv(cc,"hold");else if(p==="Back")setEv(cc,"back");modal=null}
+ else if(a==="stask"){S.tasks.push({id:"t"+(S.tasks.length+1),ts:iso(TODAY),dept:V("m-dept"),agent:me,type:V("m-type")||"غير محدد",client:V("m-client"),priority:V("m-pr"),deadline:V("m-dl"),note:V("m-note"),status:"جديد",reason:""});modal=null}
+ else if(a==="approve")t.status="معتمد";
+ else if(a==="rej")modal={t:"reason",id,v:"مرفوض"};
+ else if(a==="can")modal={t:"reason",id,v:"ملغي"};
+ else if(a==="sreason"){const x=S.tasks.find(y=>y.id===id);x.status=b.dataset.v;x.reason=V("m-reason");modal=null}
+ else if(a==="sim"){t.status={"جديد":"بدأ","بدأ":"تم","تم":"تم","مرفوض":"بدأ"}[t.status]}
+ save();render();
+});
+document.addEventListener("input",e=>{if(e.target.id==="q"){q=e.target.value;document.getElementById("cl").innerHTML=cards()}});
+document.addEventListener("change",e=>{const i=e.target.id;if(i==="mon"){mon=e.target.value||mon;render()}if(i==="fag"){fag=e.target.value;render()}if(i==="sf"){sf=e.target.value;render()}});
+document.addEventListener("keydown",e=>{if(e.key==="Enter"&&!me)document.querySelector('[data-act="login"]').click()});
+render();
+</script>
+</body>
+</html>
