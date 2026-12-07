@@ -165,7 +165,7 @@ function render(){
  if(!me){A.innerHTML=`<div class="login"><img class="logo" src="Logo.png" alt=""><h2>تسجيل الدخول</h2><input id="lu" placeholder="اسم المستخدم"><input id="lp" type="password" placeholder="كلمة المرور"><button class="p" data-act="login" style="width:100%">دخول</button>${err?`<p class="b r">${err}</p>`:""}<p class="note">للتجربة: mona (قائدة) أو sara أو ahmed أو nour، والباسورد 1234</p></div>`;document.getElementById("modal").innerHTML="";return}
  const t=tabs();if(!t.find(x=>x[0]===tab))tab=t[0][0];
  const v={analysis:vAn,inbox:vInbox,all:()=>vClients(S.clients,"كل العملاء"),mine:()=>vClients(S.clients.filter(c=>c.agent===me),"عملائي"),team:vTeam,follow:vFollow,tasks:vTasks}[tab];
- A.innerHTML=`<div class="shell"><aside class="side"><h1><img class="logo" src="logo.png" alt="الشركة"></h1>${t.map(([k,l,n])=>`<button class="nv ${k===tab?"on":""}" data-tab="${k}">${l}${n?`<span class="cnt">${n}</span>`:""}</button>`).join("")}<div class="me">${esc(U(me).name)}<br><button class="s" data-act="logout">خروج</button></div></aside><main>${v()}</main></div>`;
+ A.innerHTML=`<div class="shell"><aside class="side"><h1><img class="logo" src="Logo.png" alt="الشركة"></h1>${t.map(([k,l,n])=>`<button class="nv ${k===tab?"on":""}" data-tab="${k}">${l}${n?`<span class="cnt">${n}</span>`:""}</button>`).join("")}<div class="me">${esc(U(me).name)}<br><button class="s" data-act="logout">خروج</button></div></aside><main>${v()}</main></div>`;
  document.getElementById("modal").innerHTML=modal?vModal():"";
 }
 function vAn(){
