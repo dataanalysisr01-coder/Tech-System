@@ -194,7 +194,7 @@ function dr(){
  return`<div class="dr"><button class="rb" data-act="drt">${IC("follow")}<span>${rl()}</span></button>${dp?`<div class="pop"><h4>اختيار سريع</h4><div class="pre">${[["today","النهاردة"],["7","آخر 7 أيام"],["month","الشهر ده"],["last","الشهر اللي فات"],["3m","آخر 3 شهور"],["year","السنة دي"]].map(([k,l])=>`<button data-act="pre" data-v="${k}">${l}</button>`).join("")}</div><h4>شهور ${y} – اضغطي شهر البداية وبعده شهر النهاية${mpk?" (اخترتي البداية)":""}</h4><div class="mg">${MN.map((n,i)=>{const v=y+"-"+String(i+1).padStart(2,"0");return`<button class="${v>=sm&&v<=en?"on":""}" data-act="mch" data-v="${v}">${n}</button>`}).join("")}</div><h4>أو حددي أيام معينة</h4><div class="dd"><label>من<input type="date" id="rf-in" value="${rf}"></label><label>إلى<input type="date" id="rt-in" value="${rt}"></label></div><button class="p" data-act="apply" style="width:100%">تطبيق</button></div>`:""}</div>`}
 let S={users:[],clients:[],follow:[],tasks:[]};
 let me=null,tab="",modal=null,mon=iso(TODAY).slice(0,7),fag="all",err="",q="",sf="all",ca="all",dp=false,mpk=null,rf=iso(new Date(TODAY.getFullYear(),TODAY.getMonth(),1)),rt=iso(new Date(TODAY.getFullYear(),TODAY.getMonth()+1,0));
-const API="";// ← حطي هنا رابط الـ Web App بتاع الشيت
+const API="https://script.google.com/macros/s/AKfycbzEyxC_6EJNSmzHPFfId9zNc9bnKptumJ12bf6h4vMRo3J6VCTb9DrLzhfEwgkBS-wSGw/exec";// ← حطي هنا رابط الـ Web App بتاع الشيت
 let ready=false,sv;
 const call=b=>fetch(API,{method:"POST",body:JSON.stringify(b)}).then(r=>r.json());
 const save=()=>{if(!API||!ready)return;clearTimeout(sv);sv=setTimeout(()=>call({action:"save",clients:S.clients,follow:S.follow,tasks:S.tasks}).catch(()=>{err="الحفظ في الشيت فشل، جربي تاني";render()}),600)};
